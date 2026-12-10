@@ -3,7 +3,8 @@
 
 **Software Engineering | Backend Development | Data Engineering | Artificial Intelligence**
 
-Engineering student specializing in Data & AI at ECE Paris and Software Engineering Apprentice at Caisse des Dépôts Informatique.
+Engineering student specializing in Data & AI at ECE Paris 
+Software Engineering Apprentice at Caisse des Dépôts Informatique.
 
 My work focuses on backend development, distributed architectures, data processing pipelines and AI-powered applications. I enjoy building software that solves practical, real-world problems.
 
@@ -123,8 +124,6 @@ International Exchange Semester
 ---
 
 ## Contact
-
-Open to professional opportunities, technical discussions and project demonstrations.
 
 - [LinkedIn](https://www.linkedin.com/in/ferdinand-deloison-3a1716292/)
 - [Email](mailto:ferdinanddeloison@gmail.com)
