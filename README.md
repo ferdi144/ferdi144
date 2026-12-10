@@ -1,38 +1,119 @@
 
 # Ferdinand Deloison
 
-**Software Engineering | Backend | Data Engineering | Artificial Intelligence**
+**Software Engineering | Backend Development | Data Engineering | Artificial Intelligence**
 
 Engineering student specializing in Data & AI at ECE Paris and Software Engineering Apprentice at Caisse des Dépôts Informatique.
 
-I work on backend development, distributed systems, document processing pipelines and AI-powered applications.
+My work focuses on backend development, distributed architectures, data processing pipelines and AI-powered applications. I enjoy building software that solves practical, real-world problems.
 
-Based in Paris, France. Open to international full-time opportunities from September 2027.
+- Based in Paris, France
+- Engineering degree expected in 2027
+- Open to international full-time opportunities from September 2027
+
+[LinkedIn](https://www.linkedin.com/in/ferdinand-deloison-3a1716292/)
+
+---
+
+## Featured Projects
+
+### Allô Studio — AI-Powered Voice Booking Assistant
+
+An AI-powered appointment booking platform designed for local businesses, combining conversational voice agents with automated scheduling and business management.
+
+**Key features**
+
+- AI voice assistant powered by Vapi and LLMs
+- Automated appointment scheduling
+- Availability management and double-booking prevention
+- Shared calendar and business dashboard
+- Appointment modification and cancellation
+
+**Technical stack:** Vapi, Node.js, JavaScript, REST APIs, SQLite, LLMs.
+
+**Status:** Prototype under active development.
+
+---
+
+### CLAIR — AI-Assisted Accident Reporting
+
+A digital assistant designed to simplify the process of completing accident reports through guided conversations and structured information collection.
+
+**Key features**
+
+- Conversational accident declaration
+- Guided collection of driver, vehicle and accident information
+- Supporting document and image management
+- User authentication and data persistence
+- Accident report generation
+
+**Technical stack:** React, TypeScript, REST APIs, PostgreSQL, Supabase, serverless architecture.
+
+**Status:** Prototype under active development.
+
+---
+
+## Professional Experience
+
+### Caisse des Dépôts Informatique
+
+**Software Engineering Apprentice | September 2025 – Present**
+
+- Development of internal AI-powered applications using Python, LLMs and Angular.
+- Development and integration of document processing pipelines.
+- Distributed architectures and microservices integration.
+- Automated data processing, document classification and content matching.
+- Software testing, debugging and application deployment.
+
+---
 
 ## Technical Skills
 
 | Domain | Technologies |
 |---|---|
-| Languages | Python, SQL, TypeScript, JavaScript, C |
-| Backend | FastAPI, Node.js, REST APIs |
-| Frontend | Angular, React |
-| AI & Machine Learning | LLMs, AI Agents, LangChain, Scikit-learn |
+| Programming Languages | Python, SQL, TypeScript, JavaScript, C |
+| Backend Development | FastAPI, Node.js, REST APIs |
+| Frontend Development | Angular, React |
+| Artificial Intelligence | LLMs, AI Agents, LangChain, Vapi |
+| Machine Learning | Scikit-learn, Pandas |
 | Databases | PostgreSQL, MySQL, MongoDB, SQLite |
-| Data Engineering | Apache Kafka, Pandas, S3 |
+| Data Engineering | Apache Kafka, S3 |
 | DevOps | Docker, Kubernetes, Git |
+
+---
 
 ## Education
 
-- **ECE Paris** — Engineering Degree in Data & Artificial Intelligence, 2027
-- **Tecnológico de Monterrey, Mexico** — International Exchange Semester, 2024
+**ECE Paris — Graduate School of Engineering**
 
-## Certifications & Training
+Master's-level Engineering Degree in Data & Artificial Intelligence  
+2022 – 2027
 
-- Microsoft Certified: Azure AI Fundamentals (AI-900)
-- OpenAI Academy: Design and Build Agentic Systems
-- LangChain Academy: LangChain Essentials — Python
-- Hugging Face: Fundamentals of Agents
+**Tecnológico de Monterrey — Mexico**
 
-## Connect
+International Exchange Semester  
+2024
+
+---
+
+## Certifications & Professional Development
+
+- Microsoft Certified — Azure AI Fundamentals (AI-900)
+- OpenAI Academy — Design and Build Agentic Systems
+- LangChain Academy — LangChain Essentials, Python
+- Hugging Face — Fundamentals of Agents
+
+---
+
+## Professional Interests
+
+- Backend and distributed systems
+- Generative AI and autonomous agents
+- Data engineering and automation
+- Cloud computing and scalable applications
+
+---
+
+## Connect with me
 
 [LinkedIn](https://www.linkedin.com/in/ferdinand-deloison-3a1716292/)
