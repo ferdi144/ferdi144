@@ -33,6 +33,10 @@ An AI-powered appointment booking platform designed for local businesses, combin
 
 **Status:** Prototype under active development.
 
+**Source code:** Private repository. Access available upon request for recruitment and technical review.
+
+[Request repository access via LinkedIn](https://www.linkedin.com/in/ferdinand-deloison-3a1716292/)
+
 ---
 
 ### CLAIR — AI-Assisted Accident Reporting
@@ -50,6 +54,10 @@ A digital assistant designed to simplify the process of completing accident repo
 **Technical stack:** React, TypeScript, REST APIs, PostgreSQL, Supabase, serverless architecture.
 
 **Status:** Prototype under active development.
+
+**Source code:** Private repository. Access available upon request for recruitment and technical review.
+
+[Request repository access via LinkedIn](https://www.linkedin.com/in/ferdinand-deloison-3a1716292/)
 
 ---
 
@@ -75,9 +83,9 @@ A digital assistant designed to simplify the process of completing accident repo
 | Backend Development | FastAPI, Node.js, REST APIs |
 | Frontend Development | Angular, React |
 | Artificial Intelligence | LLMs, AI Agents, LangChain, Vapi |
-| Machine Learning | Scikit-learn, Pandas |
+| Machine Learning | Scikit-learn |
 | Databases | PostgreSQL, MySQL, MongoDB, SQLite |
-| Data Engineering | Apache Kafka, S3 |
+| Data Engineering | Apache Kafka, Pandas, S3 |
 | DevOps | Docker, Kubernetes, Git |
 
 ---
@@ -114,6 +122,11 @@ International Exchange Semester
 
 ---
 
-## Connect with me
+## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ferdinand-deloison-3a1716292/)
+Open to professional opportunities, technical discussions and project demonstrations.
+
+- [LinkedIn](https://www.linkedin.com/in/ferdinand-deloison-3a1716292/)
+- [Email](mailto:ferdinanddeloison@gmail.com)
+
+Private repository access may be granted upon request.
