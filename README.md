@@ -86,7 +86,7 @@ A digital assistant designed to simplify the process of completing accident repo
 | Artificial Intelligence | LLMs, AI Agents, LangChain, Vapi |
 | Machine Learning | Scikit-learn |
 | Databases | PostgreSQL, MySQL, MongoDB, SQLite |
-| Data Engineering | Apache Kafka, Pandas, S3 |
+| Data Engineering | Apache Kafka, Apache Airflow, Pandas, S3 |
 | DevOps | Docker, Kubernetes, Git |
 
 ---
